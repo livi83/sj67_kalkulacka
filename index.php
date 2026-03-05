@@ -1,4 +1,5 @@
 <?php
+//premenné pre formulár
 $first  = '';
 $second = '';
 $op     = '+';
